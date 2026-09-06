@@ -1,16 +1,18 @@
 {
-  "name": "cookingblog",
+  "name": "rathore-saree-center",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Rathore Saree Center ecommerce catalogue built with Express, EJS, and MongoDB.",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "import-assets": "node scripts/importAssets.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "cloudinary": "^2.11.0",
     "connect-flash": "^0.1.1",
     "cookie-parser": "^1.4.5",
     "dotenv": "^10.0.0",

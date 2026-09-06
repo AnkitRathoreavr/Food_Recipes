@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Banarasi",
+    "image": "banarasi-saree.jpg"
+  },
+  {
+    "name": "Kanjivaram",
+    "image": "kanjivaram-saree.jpg"
+  },
+  {
+    "name": "Chanderi",
+    "image": "chanderi-saree.jpg"
+  },
+  {
+    "name": "Cotton",
+    "image": "cotton-saree.jpg"
+  },
+  {
+    "name": "Silk",
+    "image": "silk-saree.jpg"
+  },
+  {
+    "name": "Bridal",
+    "image": "bridal-saree.jpg"
+  }
+]

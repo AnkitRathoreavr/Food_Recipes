@@ -1,0 +1,49 @@
+<% if(saree != null ) { %>
+  <div id="currentProduct" class="d-none" data-id="/saree/<%= saree._id %>" data-name="<%= saree.name %>" data-category="<%= saree.category %>" data-fabric="<%= saree.fabric || '' %>" data-price="<%= saree.price || 0 %>" data-image="<%= productImage(saree.image) %>"></div>
+
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page"><%- saree.name %></li>
+    </ol>
+  </nav>
+
+
+  <div class="row">
+
+    <div class="col-12 col-md-4">
+      <img src="<%= productImage(saree.image) %>" class="img-fluid sticky-top" style="top: 20px;" alt="<%- saree.name %>" loading="lazy">
+    </div>
+
+    <div class="col-12 col-md-8">
+      <div class="row">
+        <div class="col-12"><h1><%- saree.name %></h1></div>
+        <div class="col-12 mb-2"><i class="bi bi-tag"></i> <%- saree.category %></div>
+        <div class="col-12 mb-2"><strong><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></strong></div>
+        <% if(saree.fabric) { %>
+          <div class="col-12 mb-4"><i class="bi bi-stars"></i> <%- saree.fabric %></div>
+        <% } %>
+        <div class="col-12" style="white-space: pre-line;">
+          <h4>Product Details</h4>
+          <%- saree.description %>
+        </div>
+        <div class="col-12 pt-4">
+          <a href="mailto:<%- saree.email %>?subject=Enquiry for <%- saree.name %>" class="btn btn-dark btn-lg">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="row pt-4">
+        <div class="col-12">
+          <h4>Highlights</h4>
+          <ul class="list-group list-group-flush">
+            <% saree.highlights.forEach(function(highlight, index){ %>
+              <li class="list-group-item"><%= highlight %></li>
+            <% }) %>
+          </ul> 
+        </div>
+      </div>
+    </div>
+  </div>
+<% } else { %>
+  <p>No saree found.</p>
+<% } %>
