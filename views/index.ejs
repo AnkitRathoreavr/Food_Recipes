@@ -1,46 +1,81 @@
 <div class="row flex-lg-row-reverse align-items-center g-5 py-4 mb-4">
   <div class="col-12 col-lg-6">
-    <img src="/img/hero-image.png" width="607" height="510" class="d-block mx-lg-auto img-fluid" loading="lazy" alt="Cooking With Node.js">
+    <img src="/img/hero-image.png" width="607" height="510" class="d-block mx-lg-auto img-fluid" loading="lazy" alt="Rathore Saree Center premium saree collection">
   </div>
 
   <div class="col-12 col-lg-6">
-    <h1 class="display-5 fw-bold mb-3">Huge selection of delicios recipe ideas</h1>
+    <h1 class="display-5 fw-bold mb-3">Rathore Saree Center</h1>
     <p class="lead">
-      Explore our huge selection of delicious recipe ideas including; easy desserts, delicious vegan and vegetarian dinner ideas, gorgeous pasta recipes, quick bakes, family-friendly meals and gluten-free recipes.
+      Explore graceful Banarasi, Kanjivaram, Chanderi, cotton, silk, and bridal sarees selected for weddings, festivals, gifts, and everyday elegance.
     </p>
 
     <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-      <a href="/explore-latest" class="btn btn-primary btn-dark btn-lg px-4 me-md-2">Explore Latest</a>
-      <a href="/explore-random" class="btn btn-outline-secondary btn-lg px-4 me-md-2">Show Random</a>
+      <a href="/explore-latest" class="btn btn-primary btn-dark btn-lg px-4 me-md-2">Shop New Arrivals</a>
+      <a href="/explore-random" class="btn btn-outline-secondary btn-lg px-4 me-md-2">Featured Pick</a>
     </div>
 
   </div>
 
 </div>
 
+<% const carouselSarees = sareeSections && sareeSections.carousel ? sareeSections.carousel.slice(0, 10) : []; %>
+<% if (carouselSarees.length > 0) { %>
+<section class="saree-carousel-section py-3 py-lg-4">
+  <div id="sareeCarousel" class="carousel slide saree-carousel" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <% carouselSarees.forEach(function(saree, index) { %>
+        <button type="button" data-bs-target="#sareeCarousel" data-bs-slide-to="<%= index %>" class="<%= index === 0 ? 'active' : '' %>" aria-current="<%= index === 0 ? 'true' : 'false' %>" aria-label="<%= saree.name %>"></button>
+      <% }) %>
+    </div>
+
+    <div class="carousel-inner">
+      <% carouselSarees.forEach(function(saree, index) { %>
+      <div class="carousel-item <%= index === 0 ? 'active' : '' %>">
+        <a href="/saree/<%= saree._id %>" class="carousel-product">
+          <img src="<%= productImage(saree.image) %>" alt="<%= saree.name %>">
+          <div class="carousel-caption">
+            <span><%= saree.category %></span>
+            <h2><%= saree.name %></h2>
+            <p><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></p>
+          </div>
+        </a>
+      </div>
+      <% }) %>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#sareeCarousel" data-bs-slide="prev" aria-label="Previous saree">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#sareeCarousel" data-bs-slide="next" aria-label="Next saree">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</section>
+<% } %>
+
 
 <!-- Categories Start -->
 
 
-<div class="row row-cols-2 row-cols-lg-6 g-2 g-lg-3 py-4">
+<div class="category-strip py-4">
 
 
   <% if(categories != '') { %>
     <% categories.forEach(function(category, index) { %>
-      <a href="/categories/<%- category.name %>" class="col text-center category__link">
+      <a href="/categories/<%- category.name %>" class="text-center category__link">
         <div class="category__img shadow">
-          <img src="img/<%- category.image %>" alt="<%- category.name %>" loading="lazy">
+          <img src="/img/<%- category.image %>" alt="<%- category.name %>" loading="lazy">
         </div>
         <div class="pt-1"><%- category.name %></div>
       </a>
     <% }) %>
   <% } %>
 
-  <a href="/categories" class="col text-center category__link">
+  <a href="/categories" class="text-center category__link">
     <div class="category__img shadow">
-      <img src="img/view-all.jpg" alt="View All Categories" loading="lazy">
+      <img src="/img/view-all.jpg" alt="View All Categories" loading="lazy">
     </div>
-    <div class="pt-1">View All</div>
+        <div class="pt-1">All Collections</div>
   </a>
 
 </div>
@@ -50,46 +85,79 @@
 
 <!-- Latest Start -->
 
-<section class="pb-4 pt-4">
-  <div class="d-flex mb-2 align-items-center">
-    <h2>Latest Recipes</h2>
+<section class="pb-4 pt-4 product-discovery">
+  <div class="d-flex flex-wrap gap-3 mb-3 align-items-center">
+    <h2>New Arrivals</h2>
     <a href="/explore-latest" class="ms-auto">View More</a>
   </div>
 
-  <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
+  <div class="shop-tools mb-3">
+    <div class="shop-tool">
+      <label for="productSearch">Search</label>
+      <input type="search" id="productSearch" class="form-control" placeholder="Search by saree, fabric, colour...">
+    </div>
+    <div class="shop-tool">
+      <label for="categoryFilter">Collection</label>
+      <select id="categoryFilter" class="form-select">
+        <option value="">All collections</option>
+        <% categories.forEach(function(category) { %>
+          <option value="<%- category.name %>"><%- category.name %></option>
+        <% }) %>
+      </select>
+    </div>
+    <div class="shop-tool">
+      <label for="sortProducts">Sort</label>
+      <select id="sortProducts" class="form-select">
+        <option value="featured">Featured</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+        <option value="name">Name A-Z</option>
+      </select>
+    </div>
+    <button type="button" id="wishlistToggle" class="btn btn-outline-secondary shop-wishlist-toggle">
+      <i class="bi bi-heart"></i>
+      Wishlist
+      <span id="wishlistCount" class="wishlist-count">0</span>
+    </button>
+  </div>
 
-    <% if(food != '') { %>
-      <% food.latest.forEach(function(recipe, index){ %>
-      <a href="/recipe/<%= recipe._id %>" class="col text-center category__link">
+  <div id="productGrid" class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
+
+    <% if(sareeSections != '') { %>
+      <% sareeSections.latest.forEach(function(saree, index){ %>
+      <a href="/saree/<%= saree._id %>" class="col text-center category__link product-card" data-name="<%= saree.name %>" data-category="<%= saree.category %>" data-fabric="<%= saree.fabric || '' %>" data-price="<%= saree.price || 0 %>">
         <div class="category__img category__img--large shadow">
-          <img src="/uploads/<%= recipe.image %>" alt="<%= recipe.name %>" loading="lazy">
+          <img src="<%= productImage(saree.image) %>" alt="<%= saree.name %>" loading="lazy">
         </div>
-        <div class="pt-1"><%= recipe.name %></div>
+        <div class="pt-1"><%= saree.name %></div>
+        <div class="product-price"><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></div>
       </a>
       <% }) %>
     <% } else { %>
       <p>No items found.</p>
     <% } %>
+    <p id="emptyProducts" class="empty-products d-none">No sarees match this search.</p>
   </div>
 
 </section>
 <!-- Latest End -->
 
-<!-- Thai Start -->
+<!-- Banarasi Start -->
 <section class="pb-4 pt-4">
   <div class="d-flex mb-2 align-items-center">
-    <h2>Thai Recipes</h2>
-    <a href="/categories/Thai" class="ms-auto">View More</a>
+    <h2>Banarasi Sarees</h2>
+    <a href="/categories/Banarasi" class="ms-auto">View More</a>
   </div>
 
   <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
-    <% if(typeof food.thai !== 'undefined' && food.thai.length > 0) { %>
-      <% food.thai.forEach(function(recipe, index){ %>
-      <a href="/recipe/<%= recipe._id %>" class="col text-center category__link">
+    <% if(typeof sareeSections.banarasi !== 'undefined' && sareeSections.banarasi.length > 0) { %>
+      <% sareeSections.banarasi.forEach(function(saree, index){ %>
+      <a href="/saree/<%= saree._id %>" class="col text-center category__link product-card" data-name="<%= saree.name %>" data-category="<%= saree.category %>" data-fabric="<%= saree.fabric || '' %>" data-price="<%= saree.price || 0 %>">
         <div class="category__img category__img--large shadow">
-          <img src="/uploads/<%= recipe.image %>" alt="<%= recipe.name %>" loading="lazy">
+          <img src="<%= productImage(saree.image) %>" alt="<%= saree.name %>" loading="lazy">
         </div>
-        <div class="pt-1"><%= recipe.name %></div>
+        <div class="pt-1"><%= saree.name %></div>
+        <div class="product-price"><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></div>
       </a>
       <% }) %>
     <% } else { %>
@@ -97,23 +165,24 @@
     <% } %>
   </div>
 </section>
-<!-- Thai End -->
+<!-- Banarasi End -->
 
-<!-- American Start -->
+<!-- Kanjivaram Start -->
 <section class="pb-4 pt-4">
   <div class="d-flex mb-2 align-items-center">
-    <h2>American Recipes</h2>
-    <a href="/categories/American" class="ms-auto">View More</a>
+    <h2>Kanjivaram Sarees</h2>
+    <a href="/categories/Kanjivaram" class="ms-auto">View More</a>
   </div>
 
   <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
-    <% if(food.american != '') { %>
-      <% food.american.forEach(function(recipe, index){ %>
-      <a href="/recipe/<%= recipe._id %>" class="col text-center category__link">
+    <% if(sareeSections.kanjivaram != '') { %>
+      <% sareeSections.kanjivaram.forEach(function(saree, index){ %>
+      <a href="/saree/<%= saree._id %>" class="col text-center category__link product-card" data-name="<%= saree.name %>" data-category="<%= saree.category %>" data-fabric="<%= saree.fabric || '' %>" data-price="<%= saree.price || 0 %>">
         <div class="category__img category__img--large shadow">
-          <img src="/uploads/<%= recipe.image %>" alt="<%= recipe.name %>" loading="lazy">
+          <img src="<%= productImage(saree.image) %>" alt="<%= saree.name %>" loading="lazy">
         </div>
-        <div class="pt-1"><%= recipe.name %></div>
+        <div class="pt-1"><%= saree.name %></div>
+        <div class="product-price"><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></div>
       </a>
       <% }) %>
     <% } else { %>
@@ -121,23 +190,24 @@
     <% } %>
   </div>
 </section>
-<!-- American End -->
+<!-- Kanjivaram End -->
 
-<!-- Chinese Recipes -->
+<!-- Chanderi Sarees -->
 <section class="pb-4 pt-4">
   <div class="d-flex mb-2 align-items-center">
-    <h2>Chinese Recipes</h2>
-    <a href="/categories/American" class="ms-auto">View More</a>
+    <h2>Chanderi Sarees</h2>
+    <a href="/categories/Chanderi" class="ms-auto">View More</a>
   </div>
 
   <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
-    <% if(food.chinese != '') { %>
-      <% food.chinese.forEach(function(recipe, index){ %>
-      <a href="/recipe/<%= recipe._id %>" class="col text-center category__link">
+    <% if(sareeSections.chanderi != '') { %>
+      <% sareeSections.chanderi.forEach(function(saree, index){ %>
+      <a href="/saree/<%= saree._id %>" class="col text-center category__link product-card" data-name="<%= saree.name %>" data-category="<%= saree.category %>" data-fabric="<%= saree.fabric || '' %>" data-price="<%= saree.price || 0 %>">
         <div class="category__img category__img--large shadow">
-          <img src="/uploads/<%= recipe.image %>" alt="<%= recipe.name %>" loading="lazy">
+          <img src="<%= productImage(saree.image) %>" alt="<%= saree.name %>" loading="lazy">
         </div>
-        <div class="pt-1"><%= recipe.name %></div>
+        <div class="pt-1"><%= saree.name %></div>
+        <div class="product-price"><%= saree.price ? 'Rs. ' + saree.price.toLocaleString('en-IN') : 'Price on request' %></div>
       </a>
       <% }) %>
     <% } else { %>
@@ -145,7 +215,7 @@
     <% } %>
   </div>
 </section>
-<!-- American End -->
+<!-- Chanderi End -->
 
 
 
@@ -166,16 +236,15 @@
 
 
 
-<!-- Submit - Start -->
+<!-- Add Saree Start -->
 <section class="px-4 py-5 my-5 text-center">
-  <img src="/img/publish-recipe.png" class="d-block mx-auto mb-4 img-fluid" alt="Publish your recipe for FREE today" width="566" height="208" loading="lazy">
-  <h1 class="display-5 fw-bold">Publish your recipe for FREE today</h1>
+  <h1 class="display-5 fw-bold">Add a beautiful saree to the catalogue</h1>
   <div class="col-lg-6 mx-auto">
-    <p class="lead mb-4">Publish your Recipe in front of thousands of people for free.</p>
+    <p class="lead mb-4">List new arrivals with fabric details, care notes, price, and product images.</p>
     <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
-      <a href="/submit-recipe" class="btn btn-primary btn-dark btn-lg">Submit Recipe</a>
+      <a href="/add-saree" class="btn btn-primary btn-dark btn-lg">Add Saree</a>
     </div>
   </div>
 </section>
  
-<!-- Submit - End -->
+<!-- Add Saree End -->

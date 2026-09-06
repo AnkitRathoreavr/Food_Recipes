@@ -1,0 +1,791 @@
+[
+  {
+    "name": "Ruby Banarasi Silk Saree",
+    "description": "A rich ruby Banarasi saree with woven zari motifs, a traditional border, and a matching blouse piece. Ideal for weddings, festivals, and family celebrations.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 8499,
+    "fabric": "Banarasi silk",
+    "image": "saree-1.jpg",
+    "highlights": [
+      "Woven zari border",
+      "Blouse piece included",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Emerald Kanjivaram Saree",
+    "description": "A statement Kanjivaram saree in emerald green with gold detailing and a broad festive pallu.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 12499,
+    "fabric": "Kanjivaram silk",
+    "image": "saree-2.jpg",
+    "highlights": [
+      "Traditional temple border",
+      "Gold tone pallu",
+      "Perfect for festive wear"
+    ]
+  },
+  {
+    "name": "Pastel Chanderi Saree",
+    "description": "A lightweight pastel Chanderi saree with a graceful sheen, soft texture, and subtle woven accents.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 4699,
+    "fabric": "Chanderi silk cotton",
+    "image": "saree-3.jpg",
+    "highlights": [
+      "Lightweight drape",
+      "Subtle woven pattern",
+      "Comfortable for day events"
+    ]
+  },
+  {
+    "name": "Ivory Cotton Daily Saree",
+    "description": "A breathable cotton saree with clean lines and a soft handfeel for everyday elegance.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 1899,
+    "fabric": "Pure cotton",
+    "image": "saree-4.jpg",
+    "highlights": [
+      "Easy everyday drape",
+      "Soft cotton texture",
+      "Gentle hand wash"
+    ]
+  },
+  {
+    "name": "Midnight Silk Saree",
+    "description": "A polished silk saree in deep midnight blue with metallic accents and a smooth flowing fall.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 6999,
+    "fabric": "Art silk",
+    "image": "saree-5.jpg",
+    "highlights": [
+      "Smooth silk finish",
+      "Elegant contrast border",
+      "Blouse piece included"
+    ]
+  },
+  {
+    "name": "Royal Bridal Saree",
+    "description": "A premium bridal saree with ornate border work, festive colour contrast, and a grand ceremonial look.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 18999,
+    "fabric": "Silk blend",
+    "image": "saree-6.jpg",
+    "highlights": [
+      "Heavy festive border",
+      "Ceremonial pallu",
+      "Dry clean only"
+    ]
+  },
+  {
+    "name": "Hero Sad1 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 2499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-hero-sad1.jpg",
+    "assetSource": "hero/sad1.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Sale Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 2999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-hero-sale.png",
+    "assetSource": "hero/sale.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree1 Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 3499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-hero-saree1.jpg",
+    "assetSource": "hero/saree1.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree11 Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 3999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-hero-saree11.jpg",
+    "assetSource": "hero/saree11.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree14 Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 4499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-hero-saree14.jpg",
+    "assetSource": "hero/saree14.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree15 Saree",
+    "description": "A fresh Bridal saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 4999,
+    "fabric": "Bridal fabric",
+    "image": "asset-saree-hero-saree15.jpg",
+    "assetSource": "hero/saree15.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree16 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 5499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-hero-saree16.jpg",
+    "assetSource": "hero/saree16.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree17 Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 5999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-hero-saree17.jpg",
+    "assetSource": "hero/saree17.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree18 Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 6499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-hero-saree18.jpg",
+    "assetSource": "hero/saree18.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree19 Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 6999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-hero-saree19.jpg",
+    "assetSource": "hero/saree19.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree2 Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 7499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-hero-saree2.jpg",
+    "assetSource": "hero/saree2.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree3 Saree",
+    "description": "A fresh Bridal saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 7999,
+    "fabric": "Bridal fabric",
+    "image": "asset-saree-hero-saree3.jpg",
+    "assetSource": "hero/saree3.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Saree6 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 8499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-hero-saree6.jpg",
+    "assetSource": "hero/saree6.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Shopping Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 8999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-hero-shopping.png",
+    "assetSource": "hero/shopping.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Hero Women Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 9499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-hero-women.png",
+    "assetSource": "hero/women.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Sadi Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 9999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-shirt-sadi.jpg",
+    "assetSource": "shirt/sadi.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Saree12 Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 10499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-shirt-saree12.jpg",
+    "assetSource": "shirt/saree12.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Saree5 Saree",
+    "description": "A fresh Bridal saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 10999,
+    "fabric": "Bridal fabric",
+    "image": "asset-saree-shirt-saree5.jpg",
+    "assetSource": "shirt/saree5.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Saree7 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 11499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-shirt-saree7.jpg",
+    "assetSource": "shirt/saree7.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Shirt Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 11999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-shirt-shirt.png",
+    "assetSource": "shirt/shirt.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Shirt2 Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 12499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-shirt-shirt2.png",
+    "assetSource": "shirt/shirt2.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Shirt Shirt3 Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 12999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-shirt-shirt3.png",
+    "assetSource": "shirt/shirt3.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Website Banner Saree Fest Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 13499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-website-banner-saree-fest.jpg",
+    "assetSource": "website/banner_saree_fest.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Website Saree Saree",
+    "description": "A fresh Bridal saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 13999,
+    "fabric": "Bridal fabric",
+    "image": "asset-saree-website-saree.jpg",
+    "assetSource": "website/saree.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree1 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 14499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-women-saree1.jpg",
+    "assetSource": "women/saree1.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree10 Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 14999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-women-saree10.jpg",
+    "assetSource": "women/saree10.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree11 Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 15499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-women-saree11.jpg",
+    "assetSource": "women/saree11.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree13 Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 15999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-women-saree13.jpg",
+    "assetSource": "women/saree13.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree4 Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 16499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-women-saree4.jpg",
+    "assetSource": "women/saree4.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree8 Saree",
+    "description": "A fresh Bridal saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Bridal",
+    "price": 16999,
+    "fabric": "Bridal fabric",
+    "image": "asset-saree-women-saree8.jpg",
+    "assetSource": "women/saree8.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Saree9 Saree",
+    "description": "A fresh Banarasi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Banarasi",
+    "price": 17499,
+    "fabric": "Banarasi fabric",
+    "image": "asset-saree-women-saree9.jpg",
+    "assetSource": "women/saree9.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Women Saree",
+    "description": "A fresh Kanjivaram saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Kanjivaram",
+    "price": 17999,
+    "fabric": "Kanjivaram fabric",
+    "image": "asset-saree-women-women.png",
+    "assetSource": "women/women.png",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Women2 Saree",
+    "description": "A fresh Chanderi saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Chanderi",
+    "price": 18499,
+    "fabric": "Chanderi fabric",
+    "image": "asset-saree-women-women2.jpg",
+    "assetSource": "women/women2.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Women3 Saree",
+    "description": "A fresh Cotton saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Cotton",
+    "price": 18999,
+    "fabric": "Cotton fabric",
+    "image": "asset-saree-women-women3.jpg",
+    "assetSource": "women/women3.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Women Women4 Saree",
+    "description": "A fresh Silk saree from Rathore Saree Center, selected for festive styling, gifting, and elegant daily wear.",
+    "email": "sales@rathoresareecenter.com",
+    "category": "Silk",
+    "price": 19499,
+    "fabric": "Silk fabric",
+    "image": "asset-saree-women-women4.jpg",
+    "assetSource": "women/women4.jpg",
+    "highlights": [
+      "Boutique selected design",
+      "Blouse piece availability on request",
+      "Contact store for exact fabric and care details"
+    ]
+  },
+  {
+    "name": "Wine Red Banarasi Silk Saree",
+    "description": "A premium Banarasi silk saree in a deep wine red shade, woven with antique gold zari buttas and a grand traditional border. A strong wedding, engagement, and festive choice for customers looking for a rich classic saree with timeless appeal.",
+    "category": "Banarasi",
+    "price": 9499,
+    "fabric": "Banarasi silk",
+    "image": "carousel-wine-banarasi-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 1,
+    "highlights": [
+      "Pure Banarasi silk look",
+      "Antique gold zari weaving",
+      "Matching blouse piece included",
+      "Best for weddings and festivals",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Peacock Blue Kanjivaram Silk Saree",
+    "description": "A premium Kanjivaram silk saree featuring a peacock blue body, emerald green contrast pallu, and gold temple border. This is a high-demand festive and wedding saree style known for its heavy fall, glossy finish, and traditional South Indian look.",
+    "category": "Kanjivaram",
+    "price": 13499,
+    "fabric": "Kanjivaram silk",
+    "image": "carousel-peacock-kanjivaram-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 2,
+    "highlights": [
+      "Kanjivaram silk finish",
+      "Contrast emerald pallu",
+      "Gold temple zari border",
+      "Blouse piece included",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Champagne Gold Tissue Silk Saree",
+    "description": "An elegant tissue silk saree in champagne gold with a soft metallic sheen and silver zari detailing. Perfect for receptions, cocktail functions, gifting, and premium party wear where customers want a refined rich look without loud colours.",
+    "category": "Silk",
+    "price": 7999,
+    "fabric": "Tissue silk",
+    "image": "carousel-champagne-tissue-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 3,
+    "highlights": [
+      "Tissue silk shimmer",
+      "Silver zari woven detailing",
+      "Light festive drape",
+      "Blouse piece included",
+      "Dry clean only"
+    ]
+  },
+  {
+    "name": "Blush Pink Designer Georgette Saree",
+    "description": "A blush pink designer georgette saree with delicate embroidery and a sequin border. A popular choice for receptions, sangeet, farewell, and party wear because it is lightweight, stylish, and easy to drape.",
+    "category": "Silk",
+    "price": 5499,
+    "fabric": "Designer georgette",
+    "image": "carousel-blush-georgette-sequin.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 4,
+    "highlights": [
+      "Soft georgette fabric",
+      "Sequin and embroidery border",
+      "Lightweight designer drape",
+      "Blouse piece included",
+      "Gentle dry clean recommended"
+    ]
+  },
+  {
+    "name": "Mint Green Organza Pearl Work Saree",
+    "description": "A premium mint green organza saree with pearl work, floral thread embroidery, and a soft transparent finish. This is a trending boutique saree for daytime functions, engagement looks, and elegant festive styling.",
+    "category": "Chanderi",
+    "price": 6499,
+    "fabric": "Organza",
+    "image": "carousel-mint-organza-pearl.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 5,
+    "highlights": [
+      "Sheer organza fabric",
+      "Pearl work border",
+      "Floral thread embroidery",
+      "Trendy boutique design",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Royal Purple Paithani Silk Saree",
+    "description": "A royal purple Paithani silk saree with magenta contrast pallu and traditional gold peacock motifs. This saree brings a rich Maharashtrian festive look and is ideal for weddings, puja, and traditional family occasions.",
+    "category": "Silk",
+    "price": 11999,
+    "fabric": "Paithani silk",
+    "image": "carousel-purple-paithani-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 6,
+    "highlights": [
+      "Paithani silk finish",
+      "Gold peacock motif pallu",
+      "Magenta contrast border",
+      "Traditional festive style",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Ivory Indigo Linen Cotton Saree",
+    "description": "A breathable linen cotton saree in ivory with an indigo handblock-style border. A practical premium daily-wear and office-wear saree for customers who prefer comfort, understated design, and easy elegance.",
+    "category": "Cotton",
+    "price": 2499,
+    "fabric": "Linen cotton",
+    "image": "carousel-indigo-linen-cotton.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 7,
+    "highlights": [
+      "Linen cotton texture",
+      "Indigo printed border",
+      "Comfortable all-day drape",
+      "Office and daily wear friendly",
+      "Gentle hand wash recommended"
+    ]
+  },
+  {
+    "name": "Maroon Bridal Zari Work Saree",
+    "description": "A heavy bridal saree in deep maroon with ornate gold zari, embellished border work, and a ceremonial pallu. Designed for wedding buyers looking for a rich bridal appearance at a strong boutique price point.",
+    "category": "Bridal",
+    "price": 21999,
+    "fabric": "Bridal silk blend",
+    "image": "carousel-maroon-bridal-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 8,
+    "highlights": [
+      "Heavy bridal look",
+      "Gold zari and stone work",
+      "Grand ceremonial pallu",
+      "Blouse piece included",
+      "Dry clean only"
+    ]
+  },
+  {
+    "name": "Lavender Chanderi Silk Cotton Saree",
+    "description": "A graceful lavender Chanderi silk cotton saree with a silver zari border and lightweight translucent finish. A strong festive daytime option for customers who like soft pastel shades and traditional elegance.",
+    "category": "Chanderi",
+    "price": 4899,
+    "fabric": "Chanderi silk cotton",
+    "image": "carousel-lavender-chanderi.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 9,
+    "highlights": [
+      "Chanderi silk cotton",
+      "Silver zari border",
+      "Lightweight festive drape",
+      "Pastel boutique shade",
+      "Dry clean recommended"
+    ]
+  },
+  {
+    "name": "Black Copper Soft Silk Saree",
+    "description": "A striking black soft silk saree with copper zari border and woven buttas. A premium evening-wear saree suited for receptions, festive dinners, and customers who prefer bold colours with a rich metallic contrast.",
+    "category": "Silk",
+    "price": 7299,
+    "fabric": "Soft silk",
+    "image": "carousel-black-copper-soft-silk.jpg",
+    "email": "sales@rathoresareecenter.com",
+    "featuredCarousel": true,
+    "carouselOrder": 10,
+    "highlights": [
+      "Soft silk finish",
+      "Copper zari border",
+      "Evening festive look",
+      "Matching blouse piece included",
+      "Dry clean recommended"
+    ]
+  }
+]

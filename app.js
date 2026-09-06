@@ -4,6 +4,7 @@ const fileUpload = require('express-fileupload');
 const session = require('express-session');
 const cookieParser = require('cookie-parser');
 const flash = require('connect-flash');
+const path = require('path');
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -11,12 +12,12 @@ const port = process.env.PORT || 3000;
 require('dotenv').config();
 
 app.use(express.urlencoded( { extended: true } ));
-app.use(express.static('public'));
+app.use(express.static(path.join(__dirname, 'public')));
 app.use(expressLayouts);
 
-app.use(cookieParser('CookingBlogSecure'));
+app.use(cookieParser('RathoreSareeCenterSecure'));
 app.use(session({
-  secret: 'CookingBlogSecretSession',
+  secret: process.env.SESSION_SECRET || 'RathoreSareeCenterSecretSession',
   saveUninitialized: true,
   resave: true
 }));
@@ -25,8 +26,20 @@ app.use(fileUpload());
 
 app.set('layout', './layouts/main');
 app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
 
-const routes = require('./server/routes/recipeRoutes.js')
+app.locals.productImage = function(image) {
+  if (!image) return '/img/hero-image.png';
+  if (/^data:image\//i.test(image)) return image;
+  if (/^https?:\/\//i.test(image)) return image;
+  return `/uploads/${image}`;
+};
+
+const routes = require('./server/routes/sareeRoutes.js')
 app.use('/', routes);
 
-app.listen(port, ()=> console.log(`Listening to port ${port}`));
+if (require.main === module) {
+  app.listen(port, ()=> console.log(`Listening to port ${port}`));
+}
+
+module.exports = app;
